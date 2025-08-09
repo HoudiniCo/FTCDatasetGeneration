@@ -1,0 +1,8 @@
+path: /Users/sean/Blender/AI
+train: autosplit_train.txt # train images (relative to 'path') 4 images
+val: autosplit_val.txt # val images (relative to 'path') 4 images
+test: autosplit_test.txt
+names:
+  0: Red
+  1: Yellow
+  2: Blue
